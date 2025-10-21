@@ -29,9 +29,33 @@
 		BB5DCE1A2E71C35B0096B0FC /* HavingFunUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HavingFunUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BB5DCE3D2E71EBE00096B0FC /* Exceptions for "HavingFun" folder in "HavingFun" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Save/Save.txt,
+			);
+			target = BB5DCE022E71C3590096B0FC /* HavingFun */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		BB5DCE3E2E71EBE00096B0FC /* Exceptions for "HavingFun" folder in "Compile Sources" phase from "HavingFun" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = BB5DCDFF2E71C3590096B0FC /* Sources */;
+			membershipExceptions = (
+				Save/Save.txt,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BB5DCE052E71C3590096B0FC /* HavingFun */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BB5DCE3D2E71EBE00096B0FC /* Exceptions for "HavingFun" folder in "HavingFun" target */,
+				BB5DCE3E2E71EBE00096B0FC /* Exceptions for "HavingFun" folder in "Compile Sources" phase from "HavingFun" target */,
+			);
 			path = HavingFun;
 			sourceTree = "<group>";
 		};
